@@ -1,0 +1,57 @@
+{
+  "name": "@mambalabsdev/mcp-sanctions-list-screening",
+  "version": "1.0.0",
+  "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
+  "type": "module",
+  "bin": {
+    "mcp-sanctions-list-screening": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sanctions",
+    "ofac",
+    "sdn",
+    "kyc",
+    "aml",
+    "compliance",
+    "screening",
+    "un-sanctions",
+    "eu-sanctions",
+    "uk-sanctions",
+    "apify",
+    "mcp",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/sanctions-list-screening",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-sanctions-list-screening"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-sanctions-list-screening"
+}

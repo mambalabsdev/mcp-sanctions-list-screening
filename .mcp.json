@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-sanctions-list-screening": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-sanctions-list-screening"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
