@@ -1,7 +1,7 @@
 {
   "name": "mcp-sanctions-list-screening",
   "displayName": "Sanctions List Screening",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
   "author": {
     "name": "Mamba Labs",

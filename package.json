@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-sanctions-list-screening",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
   "type": "module",
   "bin": {
