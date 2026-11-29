@@ -214,7 +214,7 @@ server.registerTool(
       "Screen company and person names against the official OFAC SDN and Consolidated (non-SDN), UN Security Council, EU Consolidated, and UK sanctions lists, read from the government files on every run. Returns one row per name with match status, best score, and every match at or above min_score with the listed name, list, entry ID, programs, dates of birth, nationalities, aliases, and a link to the official source. A screening aid, not legal advice.",
     annotations: {
       title: "Screen names against sanctions lists",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
