@@ -1,0 +1,25 @@
+{
+  "name": "mcp-sanctions-list-screening",
+  "version": "1.0.4",
+  "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
+  "mcpServers": {
+    "mcp-sanctions-list-screening": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-sanctions-list-screening"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
