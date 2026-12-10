@@ -1,0 +1,54 @@
+{
+  "name": "mamba-sanctions-list-screening",
+  "displayName": "Sanctions List Screening",
+  "version": "1.0.4",
+  "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/sanctions-list-screening",
+  "repository": "https://github.com/mambalabsdev/mcp-sanctions-list-screening",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sanctions",
+    "ofac",
+    "sdn",
+    "kyc",
+    "aml",
+    "compliance",
+    "screening",
+    "un-sanctions",
+    "eu-sanctions",
+    "uk-sanctions",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/sanctions-list-screening",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-sanctions-list-screening/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-sanctions-list-screening": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-sanctions-list-screening@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

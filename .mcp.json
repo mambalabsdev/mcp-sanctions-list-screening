@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-sanctions-list-screening"
+        "@mambalabsdev/mcp-sanctions-list-screening@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
