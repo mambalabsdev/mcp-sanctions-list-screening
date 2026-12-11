@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Sanctions List Screening actor on Apify. Sancti
 
 ## What it does
 
-Takes company and person names and screens each against the OFAC SDN and Consolidated, UN Security Council, EU, and UK sanctions lists, read from the official files on every run. Returns match status, scores, and the listed entries with their programs and source links.
+Takes company and person names and screens each against the OFAC SDN and Consolidated, UN Security Council, EU, and UK sanctions lists, read from the official files on every run. Returns match status, scores, and the listed entries with their programs and source links, plus an audit row with list dates, outcome counts, and a SHA-256 of the result.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
