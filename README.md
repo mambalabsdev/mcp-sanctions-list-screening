@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Sanctions List Screening actor on Apify. Sanctions list screening as rows.
 
+![Sanctions List Screening output sample](docs/screenshots/sanctions-list-screening.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
