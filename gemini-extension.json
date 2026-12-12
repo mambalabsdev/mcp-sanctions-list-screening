@@ -1,6 +1,6 @@
 {
   "name": "mcp-sanctions-list-screening",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
   "mcpServers": {
     "mcp-sanctions-list-screening": {

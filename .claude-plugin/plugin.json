@@ -1,7 +1,7 @@
 {
   "name": "mamba-sanctions-list-screening",
   "displayName": "Sanctions List Screening",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Sanctions List Screening: names against OFAC, UN, EU, and UK sanctions lists.",
   "author": {
     "name": "Mamba Labs",
@@ -44,7 +44,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-sanctions-list-screening@1.0.4"
+        "@mambalabsdev/mcp-sanctions-list-screening@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
